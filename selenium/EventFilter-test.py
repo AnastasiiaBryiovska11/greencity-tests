@@ -6,7 +6,6 @@ from selenium.webdriver.support import expected_conditions as EC
 from time import sleep
 
 
-
 BASE_URL = "https://www.greencity.cx.ua/#/greenCity"
 
 if __name__ == "__main__":
